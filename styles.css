@@ -23,6 +23,7 @@ header {
 
 header h1 {
   margin-bottom: 0;
+  
 }
 
 .content {
@@ -195,18 +196,10 @@ p {
   .word-list {
     height: 20rem;
   }
+
+  hr {
+    width: 100%;
+    max-width: 32rem;
+  }
+
 }
-
-
-/* .link-btn {
-  width: 60%;
-  height: 2rem;
-  padding: 4px;
-  margin: 6px;
-  font-size: 14px;
-  letter-spacing: .04em;
-  background-color: #121213;
-  border: 2px solid #3A3A3C;
-  text-align: center;
-  color: #ffffff;
-} */
